@@ -1,4 +1,6 @@
-# Author-developed Skills for AI Agents, Engineering, Research and Automation
+# Agent Skills
+
+Maintained by [Alexander Grigoryev](https://github.com/agrigoryev-engineering).
 
 A collection of independently developed agent skills with documented behavior, limitations, and evaluation criteria.
 
