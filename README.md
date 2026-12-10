@@ -10,7 +10,7 @@ A collection of independently developed agent skills with documented behavior, l
 
 | Skill | Version | Status | Purpose |
 | --- | --- | --- | --- |
-| [Epistemic Guard](skills/epistemic-guard/SKILL.md) | 0.1.2 | Experimental | Retrospective causal audit of erroneous agent trajectories and error propagation. |
+| [Epistemic Guard](skills/epistemic-guard/SKILL.md) | 0.3.0 | Manual retrospective audit (no auto-activation) | Manual retrospective audit of the agent's own preceding work: root causes, error inheritance, and return to the original goal. |
 
 ## Epistemic Guard
 
@@ -28,7 +28,7 @@ Epistemic Guard investigates how an agent's unsupported premises, decisions and 
 
 Репозиторий авторских навыков для ИИ-агентов, инженерных задач, исследований и автоматизации. Каждый Skill размещается в отдельном каталоге с инструкциями, документацией и сценариями испытаний.
 
-**Epistemic Guard v0.1.2** — экспериментальный механизм причинного анализа ошибочных траекторий ИИ-агентов: от первичных предпосылок до унаследованных ошибок, вторичных ветвей и точки восстановления.
+**Epistemic Guard v0.3.0** — рабочий инструмент ручной ретроспективной диагностики: агент по явному вызову приостанавливает разработку и аудитирует собственную предшествующую работу — от исходной цели и фактической задачи до первопричин, наследования ошибок и плана возврата. Автоматической активации нет; экспериментально доказанное превосходство не заявлено (см. docs/epistemic-guard/INSTALLATION_RU.md). Предыдущие версии сохранены в Git-истории и archive.
 
 Для применения передайте агенту [SKILL.md](skills/epistemic-guard/SKILL.md) и явно попросите применить его к текущей сессии. Автоматическая активация только от вложения файла не гарантирована. Совместимость с платформами и эффективность пока экспериментально не подтверждены.
 
